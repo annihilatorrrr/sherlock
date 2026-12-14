@@ -3,7 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -16,8 +16,8 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -32,6 +32,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
